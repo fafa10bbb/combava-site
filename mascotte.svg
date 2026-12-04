@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Combava, la mascotte</title>
+  <path fill="#1F8A56" d="M195 26A88.25 88.25 0 0 1 252.5 130A88.25 88.25 0 0 1 195 26Z"/>
+  <path fill="#279A67" d="M316 26A88.25 88.25 0 0 1 258.5 130A88.25 88.25 0 0 1 316 26Z"/>
+  <circle cx="255.5" cy="281" r="170" fill="#34B37A"/>
+  <path fill="#FF8B5E" d="M85.5 217.17A545.5 545.5 0 0 1 425.5 217.17V267.17A545.5 545.5 0 0 0 85.5 267.17Z"/>
+  <circle cx="255.5" cy="240.5" r="21" fill="#FFFFFF" fill-opacity="0.9"/>
+  <circle cx="161.5" cy="340.5" r="21" fill="#FF8B5E" fill-opacity="0.35"/>
+  <circle cx="349.5" cy="340.5" r="21" fill="#FF8B5E" fill-opacity="0.35"/>
+  <circle cx="204" cy="307" r="16.5" fill="#17202B"/>
+  <circle cx="307" cy="307" r="16.5" fill="#17202B"/>
+  <path fill="none" stroke="#17202B" stroke-width="17" stroke-linecap="round" d="M205.5 350.5A71.2 71.2 0 0 0 305.5 350.5"/>
+</svg>
